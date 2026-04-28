@@ -1,0 +1,27 @@
+{
+  "name": "nevup-backend",
+  "version": "1.0.0",
+  "description": "NevUp Trade Journal Engine - System of Record",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "worker": "node src/workers/metricsWorker.js",
+    "test": "node --test tests/",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "fastify": "^4.26.0",
+    "@fastify/cors": "^9.0.1",
+    "pg": "^8.11.3",
+    "ioredis": "^5.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^9.0.1",
+    "csv-parse": "^5.5.3",
+    "pino": "^8.18.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=20"
+  }
+}

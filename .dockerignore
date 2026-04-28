@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.git
+.env
+k6/results.json
+k6/report.html
+k6/summary.json
+*.md
+tests/
